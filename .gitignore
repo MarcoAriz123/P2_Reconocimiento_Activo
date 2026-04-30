@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Scapy / capturas temporales
+*.pcap
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Typst auxiliares
+*.aux
+*.log
